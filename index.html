@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f"><meta name="description" content="CodeNova 3D — Learn. Code. Visualize. An interactive programming studio.">
+<title>CodeNova 3D — Learn. Code. Visualize.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header class="top"><a class="brand" href="#"><span class="logo">N</span><span><b>CodeNova <i>3D</i></b><small>LEARN · CODE · VISUALIZE</small></span></a><div class="accountbar"><span id="wallet" class="wallet">🪙 0</span><button id="authBtn" class="ghost">Sign in</button><button id="logoutBtn" class="ghost" hidden>Sign out</button></div></header>
+<main>
+<section class="hero"><div class="eyebrow">YOUR INTERACTIVE PROGRAMMING STUDIO</div><h1>Make code <em>visible.</em></h1><p>Write programs, explore data structures, and understand how values are organized in memory.</p><div class="chips"><span>C</span><span>C++</span><span>Java</span><span>3D memory explorer</span></div></section>
+
+<section class="rewards panel">
+ <div class="rewardtop"><div><div class="eyebrow">NOVA REWARDS / YOUR PROGRESS</div><h2>Learn more. Earn more.</h2><p>Complete coding missions, build streaks and collect coins as you improve.</p></div><div class="wallet"><small>COIN WALLET</small><strong>🪙 <span id="coinBalance">100</span></strong><small id="levelLabel">LEVEL 1 · BEGINNER</small></div></div>
+ <div class="rewardgrid">
+  <div class="rewardbox"><small>YOUR XP</small><b id="xpValue">0 XP</b><div class="xpbar"><i id="xpFill"></i></div><small id="xpNext">0 / 100 XP to Learner</small></div>
+  <div class="rewardbox"><small>LOGIN STREAK</small><b>🔥 <span id="streakValue">1</span> day</b><small>Keep learning every day</small></div>
+  <div class="rewardbox"><small>MISSIONS DONE</small><b id="missionCount">0 / 3</b><small>Today's practice goals</small></div>
+ </div>
+ <div class="missionhead"><h3>Today's missions</h3><span>DEMO REWARDS</span></div>
+ <div class="missions">
+  <div class="mission"><div><b>👨‍💻 Solve a coding challenge</b><small>Practice a problem and mark it complete</small></div><button class="claim" data-reward="20" data-xp="20">Claim +20 🪙</button></div>
+  <div class="mission"><div><b>🎯 Complete a daily mission</b><small>Finish a learning task</small></div><button class="claim" data-reward="30" data-xp="30">Claim +30 🪙</button></div>
+  <div class="mission"><div><b>📅 Daily login reward</b><small>Come back tomorrow to continue your streak</small></div><button class="claim" data-reward="5" data-xp="5">Claim +5 🪙</button></div>
+ </div>
+ <div class="shophead"><h3>Nova Shop</h3><span>SPEND YOUR COINS</span></div>
+ <div class="shopitems">
+  <div class="shopitem"><b>🌌 Neon theme</b><small>100 coins</small><button class="buy" data-cost="100" data-item="Neon theme">Unlock</button></div>
+  <div class="shopitem"><b>🤖 Robot avatar</b><small>150 coins</small><button class="buy" data-cost="150" data-item="Robot avatar">Unlock</button></div>
+  <div class="shopitem"><b>🏅 Profile badge</b><small>250 coins</small><button class="buy" data-cost="250" data-item="Profile badge">Unlock</button></div>
+ </div>
+ <div class="rewardnotice" id="rewardNotice">Welcome to Nova Rewards! This is a local demo wallet.</div>
+</section>
+
+<section class="work">
+<div class="panel editor">
+<div class="panelhead"><div><small>01 / EDITOR</small><h2>Code workspace</h2></div><button id="download" class="ghost">↓ Save code</button></div>
+<div class="controls"><label>LANGUAGE<select id="language"><option value="c">C</option><option value="cpp">C++</option><option value="java">Java</option></select></label><label>CHALLENGE<select id="challenge"><option value="hello">Hello World</option><option value="sum-two">Sum Two Numbers</option><option value="array-sum">Array Sum</option></select></label><label>STARTER<select id="sample"><option value="hello">Hello world</option><option value="array">Array</option><option value="loop">Loop</option></select></label><button id="load" class="ghost">Load example</button></div>
+<textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<div class="editorbottom"><span id="lineinfo">Ready</span><button id="run" class="run">▶ Run code</button></div>
+<div class="outputhead">OUTPUT <span id="runstate">Compiler not connected</span></div><pre id="output">Your program output will appear here.</pre>
+</div>
+<div class="panel visual">
+<div class="panelhead"><div><small>02 / MEMORY LAB</small><h2>3D memory explorer</h2></div><span class="tag">INTERACTIVE</span></div>
+<p class="hint">Enter comma-separated whole numbers to create a visual memory layout.</p>
+<div class="memcontrols"><input id="values" value="10, 20, 30, 40" aria-label="Memory values"><button id="visualize" class="ghost">Visualize</button></div>
+<div class="scene"><div class="gridbg"></div><div id="cells" class="cells"></div><div class="scenefoot">ILLUSTRATIVE MEMORY MODEL · NOT LIVE PROCESS MEMORY</div></div>
+<div class="inspector"><div class="inspecthead">MEMORY INSPECTOR <span id="count">4 CELLS</span></div><div id="rows"></div></div>
+</div></section>
+<section class="lower"><div class="panel note"><small>03 / HOW IT WORKS</small><h2>From code to concepts</h2><p>This workspace currently includes editable C, C++ and Java examples plus an interactive memory-layout teaching tool. Online compilation is not connected yet; it requires a separately hosted, secured compiler service.</p></div><div class="panel note"><small>04 / COMING NEXT</small><h2>Real execution</h2><p>The next setup step is connecting a backend compiler for C, C++ and Java. Never expose an unrestricted code-execution server directly to the public internet.</p></div></section>
+</main><footer><b>CodeNova 3D</b><span>Learn. Code. Visualize.</span></footer>
+<script type="module" src="app.js"></script></body></html>
