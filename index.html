@@ -6,7 +6,22 @@
 <link rel="stylesheet" href="styles.css"></head><body>
 <header class="top"><a class="brand" href="#"><span class="logo">N</span><span><b>CodeNova <i>3D</i></b><small>LEARN · CODE · VISUALIZE</small></span></a><div class="accountbar"><span id="wallet" class="wallet">🪙 0</span><button id="authBtn" class="ghost">Sign in</button><button id="logoutBtn" class="ghost" hidden>Sign out</button></div></header>
 <main>
-<section class="hero"><div class="eyebrow">YOUR INTERACTIVE PROGRAMMING STUDIO</div><h1>Make code <em>visible.</em></h1><p>Write programs, explore data structures, and understand how values are organized in memory.</p><div class="chips"><span>C</span><span>C++</span><span>Java</span><span>3D memory explorer</span></div></section>
+<section class="panel" id="accountPanel" style="padding:20px;margin:20px 0">
+  <h2>Nova Player Account</h2>
+  <p id="accountStatus">NOT SIGNED IN</p>
+  <div id="authForms">
+    <input id="email" type="email" placeholder="Your email">
+    <input id="password" type="password" placeholder="Password (8+ characters)">
+    <button id="signupBtn">Sign Up</button>
+    <button id="loginBtn">Sign In</button>
+  </div>
+  <div id="playerInfo" hidden>
+    <p>Welcome, <span id="playerEmail"></span></p>
+    <button id="dailyBtn">Claim daily reward</button>
+  </div>
+  <p id="authMessage"></p>
+  <p id="rewardMessage"></p>
+</section><section class="hero"><div class="eyebrow">YOUR INTERACTIVE PROGRAMMING STUDIO</div><h1>Make code <em>visible.</em></h1><p>Write programs, explore data structures, and understand how values are organized in memory.</p><div class="chips"><span>C</span><span>C++</span><span>Java</span><span>3D memory explorer</span></div></section>
 
 <section class="rewards panel">
  <div class="rewardtop"><div><div class="eyebrow">NOVA REWARDS / YOUR PROGRESS</div><h2>Learn more. Earn more.</h2><p>Complete coding missions, build streaks and collect coins as you improve.</p></div><div class="wallet"><small>COIN WALLET</small><strong>🪙 <span id="coinBalance">100</span></strong><small id="levelLabel">LEVEL 1 · BEGINNER</small></div></div>
