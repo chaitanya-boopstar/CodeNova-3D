@@ -42,8 +42,8 @@ refreshRewards();
 
 // Supabase account and wallet integration. Add your project URL and anon key below.
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
-const SUPABASE_URL = 'PASTE_YOUR_SUPABASE_PROJECT_URL_HERE';
-const SUPABASE_ANON_KEY = 'PASTE_YOUR_SUPABASE_ANON_KEY_HERE';
+const SUPABASE_URL = 'https://hodtwbsjpdpqnozrzime.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_1seKJyRjpj94-lF3ERGuug_jD5jznJD';
 const configured = !SUPABASE_URL.startsWith('PASTE_') && !SUPABASE_ANON_KEY.startsWith('PASTE_');
 const authBtn=document.getElementById('authBtn'),logoutBtn=document.getElementById('logoutBtn');
 const authForms=document.getElementById('authForms'),playerInfo=document.getElementById('playerInfo');
@@ -59,8 +59,8 @@ if(configured){
   authMessage.textContent='Account setup is not finished yet. Follow the Supabase setup in README.md, then add your project URL and public anon key to app.js.';
   authBtn.disabled=true;authBtn.textContent='Setup needed';
 }
-async function refreshAccount(){
- if(!supabase)return;
+async function refreshAccount(){1
+ if(!supabase)return;1
  authForms.hidden=!!currentUser;playerInfo.hidden=!currentUser;authBtn.hidden=!!currentUser;logoutBtn.hidden=!currentUser;
  accountStatus.textContent=currentUser?'SIGNED IN':'NOT SIGNED IN';
  if(!currentUser){wallet.textContent='🪙 0';return;}
